@@ -22,13 +22,13 @@
   },
   "devDependencies": {
     "@playwright/test": "^1.56.1",
-    "@tailwindcss/postcss": "^4.1.14",
+    "@tailwindcss/postcss": "^4.3.5",
     "@types/node": "^20.14.12",
     "@types/react": "^19.2.2",
     "@types/react-dom": "^19.2.1",
     "eslint": "^9.37.0",
     "eslint-config-next": "15.5.29",
-    "tailwindcss": "^4.1.14",
+    "tailwindcss": "^4.3.5",
     "typescript": "^5.6.3"
   },
   "engines": {
@@ -40,7 +40,7 @@
       "postcss": "8.5.23"
     },
     "@typescript-eslint/typescript-estree": {
-      "minimatch": "11.0.1"
+      "minimatch": "11.0.10"
     }
   }
 }
