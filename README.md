@@ -36,7 +36,7 @@ The test commands use the project scripts directly, without an extra server orch
 
 Dependency security updates stay on the Next.js 15.5 maintenance line. Two
 scoped overrides cover upstream pins: Next.js uses PostCSS 8.5.23, and the
-TypeScript ESLint parser uses minimatch 11.0.1. Recheck these overrides when
+TypeScript ESLint parser uses minimatch 11.0.10. Recheck these overrides when
 upgrading the parent packages. Verify lockfile changes with the unit tests,
 production build (including lint and types), and isolated browser checks.
 The retired Early Access endpoint remains closed and has no mail dependency.
